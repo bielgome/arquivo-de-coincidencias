@@ -1,0 +1,21 @@
+# Sistema operacional
+.DS_Store
+Thumbs.db
+
+# Editores
+.vscode/
+.idea/
+
+# Segredos — nunca subir
+.env
+.env.*
+*.local
+credentials*.json
+secrets*.json
+
+# Dependências
+node_modules/
+
+# Cache
+.cache/
+__pycache__/
